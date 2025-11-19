@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Button from '../components/Button.astro';
+---
+
+<BaseLayout title="About">
+  <!-- Hero Section -->
+  <section class="container-padding max-w-7xl mx-auto pt-20 pb-12">
+    <div class="max-w-3xl mx-auto text-center">
+      <h1 class="text-5xl md:text-6xl lg:text-7xl font-khand font-bold uppercase leading-tight mb-6">
+        About <span class="text-violent-blue">Me</span>
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-600">
+        Blockchain Developer • Web3 Enthusiast • Technology Innovator
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="container-padding max-w-4xl mx-auto pb-20">
+    <div class="space-y-8 text-lg leading-relaxed text-gray-700">
+      <div class="space-y-6">
+        <h2 class="text-3xl md:text-4xl font-khand font-bold uppercase text-black mb-4">
+          My Journey
+        </h2>
+        
+        <p>
+          My journey into the world of Web3 began several years ago when I first discovered the revolutionary potential of blockchain technology. What started as curiosity quickly evolved into a passion for building decentralized applications that can transform how we interact with digital systems.
+        </p>
+        
+        <p>
+          Through countless hours of learning, experimenting, and building, I've developed expertise in smart contract development, decentralized finance protocols, and blockchain architecture. Each project has been an opportunity to push the boundaries of what's possible in the decentralized web.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <h2 class="text-3xl md:text-4xl font-khand font-bold uppercase text-black mb-4">
+          What I Do
+        </h2>
+        
+        <p>
+          As a blockchain developer, I specialize in creating robust and secure smart contracts that power decentralized applications. My work spans across various domains of Web3, including DeFi protocols, NFT marketplaces, and DAO governance systems.
+        </p>
+        
+        <p>
+          I believe in writing clean, efficient, and thoroughly tested code that not only meets technical requirements but also provides excellent user experiences. Security is paramount in my development process, and I employ best practices to ensure the safety of user funds and data.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <h2 class="text-3xl md:text-4xl font-khand font-bold uppercase text-black mb-4">
+          My Mission
+        </h2>
+        
+        <p>
+          My mission is to contribute to the growth and adoption of Web3 technologies by building products that are not only technically sound but also accessible to mainstream users. I believe that blockchain technology has the power to create more transparent, fair, and efficient systems.
+        </p>
+        
+        <p>
+          Through my work, I aim to bridge the gap between complex blockchain technology and everyday users, making decentralized applications as intuitive and user-friendly as their traditional counterparts. Every line of code I write is a step toward a more decentralized future.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <h2 class="text-3xl md:text-4xl font-khand font-bold uppercase text-black mb-4">
+          Beyond Code
+        </h2>
+        
+        <p>
+          When I'm not writing smart contracts or exploring new blockchain protocols, you can find me contributing to open-source projects, mentoring aspiring blockchain developers, or sharing insights through my weekly newsletter. I believe in the power of community and the importance of knowledge sharing in advancing the Web3 ecosystem.
+        </p>
+        
+        <p>
+          I'm always excited to connect with fellow builders, innovators, and anyone interested in the future of decentralized technology. Whether you have a project idea, a technical question, or just want to discuss the latest developments in blockchain, I'm here to engage and collaborate.
+        </p>
+      </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="mt-16 p-8 bg-gray-50 rounded-xl text-center">
+      <h3 class="text-3xl font-khand font-bold uppercase mb-4">
+        Let's Build Together
+      </h3>
+      <p class="text-lg text-gray-600 mb-6">
+        Have a project in mind or want to collaborate? I'd love to hear from you.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <Button href="/projects" size="md">
+          View My Projects
+        </Button>
+        <Button href="/#newsletter" variant="outline" size="md">
+          Get In Touch
+        </Button>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

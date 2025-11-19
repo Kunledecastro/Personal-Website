@@ -1,0 +1,39 @@
+---
+const currentYear = new Date().getFullYear();
+
+const footerLinks = [
+  { name: 'Twitter', href: '#' },
+  { name: 'GitHub', href: '#' },
+  { name: 'LinkedIn', href: '#' },
+  { name: 'Email', href: '#' },
+];
+---
+
+<footer class="bg-gray-50 border-t border-gray-200">
+  <div class="container-padding max-w-7xl mx-auto section-spacing">
+    <div class="flex flex-col md:flex-row justify-between items-center space-y-8 md:space-y-0">
+      <!-- Brand -->
+      <div class="text-center md:text-left">
+        <h3 class="text-3xl font-khand font-bold uppercase mb-2">Adekunle Oludele</h3>
+        <p class="text-gray-600">Building the future with Web3</p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="flex space-x-6">
+        {footerLinks.map(link => (
+          <a 
+            href={link.href}
+            class="text-gray-600 hover:text-violent-blue transition-colors text-lg"
+          >
+            {link.name}
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-12 pt-8 border-t border-gray-200 text-center">
+      <p class="text-gray-500">© {currentYear} Adekunle Oludele. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

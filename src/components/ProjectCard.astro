@@ -1,0 +1,32 @@
+---
+import Button from './Button.astro';
+
+export interface Props {
+  title: string;
+  description: string;
+  tag: string;
+  link?: string;
+}
+
+const { title, description, tag, link = '#' } = Astro.props;
+---
+
+<div class="bg-white border border-gray-200 rounded-xl p-6 md:p-8 hover:border-violent-blue/30 hover:shadow-lg transition-all duration-300">
+  <div class="mb-4">
+    <span class="inline-block px-3 py-1 bg-violent-blue/10 text-violent-blue text-sm font-medium rounded-full">
+      {tag}
+    </span>
+  </div>
+  
+  <h3 class="text-2xl md:text-3xl font-khand font-bold uppercase mb-3">
+    {title}
+  </h3>
+  
+  <p class="text-gray-600 text-lg leading-relaxed mb-6">
+    {description}
+  </p>
+  
+  <Button href={link} variant="outline" size="sm">
+    View Project →
+  </Button>
+</div>

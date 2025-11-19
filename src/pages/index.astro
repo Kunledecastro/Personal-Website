@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Button from '../components/Button.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+
+const featuredProjects = [
+  {
+    title: 'DeFi Protocol',
+    description: 'A decentralized finance protocol that enables seamless token swaps and liquidity provision.',
+    tag: 'Smart Contracts',
+  },
+  {
+    title: 'NFT Marketplace',
+    description: 'A fully decentralized marketplace for creating, buying, and selling digital collectibles.',
+    tag: 'Web3',
+  },
+  {
+    title: 'DAO Platform',
+    description: 'A governance platform that empowers communities to make collective decisions on-chain.',
+    tag: 'Blockchain',
+  },
+];
+---
+
+<BaseLayout title="Home">
+  <!-- Hero Section -->
+  <section class="container-padding max-w-7xl mx-auto section-spacing">
+    <div class="text-center max-w-4xl mx-auto">
+      <h1 class="text-6xl md:text-7xl lg:text-8xl font-khand font-bold uppercase leading-none mb-6">
+        Building The<br />
+        <span class="text-violent-blue">Future of Web3</span>
+      </h1>
+      
+      <p class="text-xl md:text-2xl text-gray-600 mb-10 leading-relaxed">
+        I'm Adekunle Oludele, a blockchain developer and Web3 enthusiast passionate about decentralized technology and its potential to reshape the digital world.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <Button href="/projects" size="lg">
+          View My Work
+        </Button>
+        <Button href="#newsletter" variant="outline" size="lg">
+          Join Newsletter
+        </Button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview Section -->
+  <section class="bg-gray-50">
+    <div class="container-padding max-w-7xl mx-auto section-spacing">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-khand font-bold uppercase mb-8">
+          About Me
+        </h2>
+        
+        <p class="text-xl text-gray-600 leading-relaxed mb-8">
+          With years of experience in blockchain development, I specialize in creating innovative solutions that leverage the power of decentralized networks. My journey in Web3 has taken me through various projects ranging from DeFi protocols to NFT marketplaces.
+        </p>
+        
+        <p class="text-xl text-gray-600 leading-relaxed mb-10">
+          I believe in the transformative potential of blockchain technology and am committed to building products that make Web3 accessible to everyone.
+        </p>
+        
+        <Button href="/about" variant="secondary" size="md">
+          Learn More About Me
+        </Button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section class="container-padding max-w-7xl mx-auto section-spacing">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl md:text-5xl font-khand font-bold uppercase mb-4">
+        Featured Projects
+      </h2>
+      <p class="text-xl text-gray-600">
+        Some of my recent work in the blockchain space
+      </p>
+    </div>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+      {featuredProjects.map(project => (
+        <ProjectCard 
+          title={project.title}
+          description={project.description}
+          tag={project.tag}
+        />
+      ))}
+    </div>
+    
+    <div class="text-center">
+      <Button href="/projects" size="lg" variant="primary">
+        View All Projects
+      </Button>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="container-padding max-w-7xl mx-auto section-spacing">
+    <NewsletterForm />
+  </section>
+</BaseLayout>

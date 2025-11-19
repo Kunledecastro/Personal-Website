@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+
+const projects = [
+  {
+    title: 'DeFi Yield Aggregator',
+    description: 'An automated yield farming protocol that optimizes returns across multiple DeFi platforms.',
+    tag: 'DeFi',
+  },
+  {
+    title: 'Cross-Chain Bridge',
+    description: 'A secure bridge protocol enabling seamless asset transfers between different blockchain networks.',
+    tag: 'Infrastructure',
+  },
+  {
+    title: 'NFT Minting Platform',
+    description: 'A user-friendly platform for artists to create and launch their NFT collections without coding.',
+    tag: 'NFTs',
+  },
+  {
+    title: 'Decentralized Exchange',
+    description: 'An AMM-based DEX with advanced features like limit orders and concentrated liquidity.',
+    tag: 'DeFi',
+  },
+  {
+    title: 'DAO Governance Tool',
+    description: 'A comprehensive governance framework for decentralized autonomous organizations.',
+    tag: 'Governance',
+  },
+  {
+    title: 'Web3 Social Network',
+    description: 'A decentralized social platform where users own their data and content.',
+    tag: 'Social',
+  },
+  {
+    title: 'Blockchain Gaming SDK',
+    description: 'A developer toolkit for integrating blockchain features into gaming applications.',
+    tag: 'Gaming',
+  },
+  {
+    title: 'Smart Contract Audit Tool',
+    description: 'An automated security analysis tool for identifying vulnerabilities in smart contracts.',
+    tag: 'Security',
+  },
+  {
+    title: 'Decentralized Storage',
+    description: 'A distributed storage solution leveraging IPFS and blockchain for data persistence.',
+    tag: 'Storage',
+  },
+];
+---
+
+<BaseLayout title="Projects">
+  <!-- Hero Section -->
+  <section class="container-padding max-w-7xl mx-auto pt-20 pb-12">
+    <div class="max-w-3xl mx-auto text-center">
+      <h1 class="text-5xl md:text-6xl lg:text-7xl font-khand font-bold uppercase leading-tight mb-6">
+        My <span class="text-violent-blue">Projects</span>
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-600">
+        Exploring the possibilities of Web3 through innovative solutions
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section class="container-padding max-w-7xl mx-auto pb-20">
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {projects.map(project => (
+        <ProjectCard 
+          title={project.title}
+          description={project.description}
+          tag={project.tag}
+        />
+      ))}
+    </div>
+
+    <!-- Additional Info Section -->
+    <div class="mt-20 text-center max-w-3xl mx-auto">
+      <div class="p-8 bg-gray-50 rounded-xl">
+        <h2 class="text-3xl font-khand font-bold uppercase mb-4">
+          Open Source Contributions
+        </h2>
+        <p class="text-lg text-gray-600 mb-6">
+          In addition to my personal projects, I actively contribute to various open-source blockchain protocols and tools. I believe in the collaborative nature of Web3 development and the importance of building in public.
+        </p>
+        <p class="text-lg text-gray-600">
+          All my projects prioritize security, user experience, and decentralization. Each solution is built with scalability in mind and follows industry best practices for smart contract development.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
